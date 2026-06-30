@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% for i in a %}
+       <h2>{{ i.name }}</h2>
+       <h2>{{ i.email }}</h2>
+    {% empty %}
+        <h1>No Employees Found</h1>
+    {% endfor %}
+</body>
+</html>
